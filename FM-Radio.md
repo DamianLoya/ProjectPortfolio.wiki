@@ -1,1 +1,6 @@
 todo: everything
+
+Amplifier:
+
+Oscillator:
+
