@@ -15,4 +15,4 @@ Open house is an event held every year by the Kansas State College of Engineerin
 # Bottom lit RGB Fixture
 ![rgbCat](https://github.com/DamianLoya/ProjectPortfolio/blob/master/Images/RGBcat.jpg)
 
-Was experimenting with edge lighting Plexiglas so laser etched this piece and placed a led strip in the base.
+Was experimenting with edge lighting Plexiglas so I laser etched this piece and placed a led strip in the base.
