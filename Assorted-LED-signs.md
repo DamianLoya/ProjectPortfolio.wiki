@@ -2,7 +2,7 @@ In the spirit of running a Maker space I would usually have an LED/Signage relat
 
 Here are a few of my favorites: 
 
-![Cloud 9 RGB LED Sign](https://photos.app.goo.gl/WLqEiHphFzJJmcEp8)
+![Cloud 9 RGB LED Sign](/images/C9)
 
 ![Countdown Sign](https://photos.app.goo.gl/itL81mwNCGsoLBfH8)
 
