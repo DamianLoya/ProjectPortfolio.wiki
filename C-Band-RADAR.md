@@ -27,6 +27,8 @@ View of PCB in KiCad
 Revision 3 Todos:
 
 Implement a PLL for better precision/ less drift
-Move Antennas off board and redesign for better selectivity 
+
+Move Antennas off board and redesign for better selectivity
+ 
 Move to 4 Layers to allow better power routing and shrinking of T lines and micro strip structures.
  
