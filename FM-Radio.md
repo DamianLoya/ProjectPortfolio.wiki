@@ -2,5 +2,8 @@ An FM radio was built during ECE 662: Analog Communication Circuit Design. Each 
 
 ![FMBlock](https://github.com/DamianLoya/ProjectPortfolio/blob/master/Images/FMBlock.jpg)
 
+We experienced first hand the joy of having your amplifiers oscillating and our oscillators amplifying. 
+
 ![FMIntegrated](https://github.com/DamianLoya/ProjectPortfolio/blob/master/Images/FMIntegrated.jpg)
+
 
