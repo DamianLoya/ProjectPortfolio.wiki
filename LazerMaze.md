@@ -1,7 +1,7 @@
 Inspired by the likes of "Oceans 12" and "Get Smart"  a group of young engineers thought it would be really awesome to have a laser tripwire maze for our maker space. After playing around with a couple laser diodes and photo resistors thinking it would be quick and easy we learned how long it takes to do a project right.
 
 ![LazerMaze](https://github.com/DamianLoya/ProjectPortfolio/blob/master/Images/LazerMaze.jpg)
-ECE department entry for the Interactive Category for the 2017 KSU Open House. Won second place in points but first in the fan vote. 
+ECE department entry for the Interactive Category for the 2017 KSU Open House. Won second place in points but first in the fan vote (and our hearts). 
 
 This was my first project leading a team of people and was a huge learning experience. There ended up being 2 versions of the implementation made one. The one shown above is a unit that can be placed in a hallway with all the sensors and lasers built into it. 3D printed mirror mounts were designed to bounce the lasers down the hall and back.
 
