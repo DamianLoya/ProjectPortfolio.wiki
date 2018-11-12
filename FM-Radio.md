@@ -1,6 +1,6 @@
-todo: everything
+An FM radio was built during ECE 662: Analog Communication Circuit Design. Each of the Blocks shown below were designed, built, and tested and at the end of the class integrated together into a functional Radio.
 
-Amplifier:
+![FMBlock](https://github.com/DamianLoya/ProjectPortfolio/blob/master/Images/FMBlock.jpg)
 
-Oscillator:
+![FMIntegrated](https://github.com/DamianLoya/ProjectPortfolio/blob/master/Images/FMIntegrated.jpg)
 
