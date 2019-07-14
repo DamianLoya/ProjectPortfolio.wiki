@@ -6,6 +6,8 @@ Project Olympus is a Liquid Biprollent rocket completely designed by students. I
 About Project Olympus:
 https://stanfordssi.org/teams/rockets
 
+Video of Engine Hot Fire(Prop-aganda Video):
+https://www.youtube.com/watch?v=9osoALNrB40
 
 Repository for Quail code:
 https://github.com/stanford-ssi/olympus-quail
